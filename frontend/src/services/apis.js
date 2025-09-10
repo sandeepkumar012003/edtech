@@ -1,7 +1,7 @@
 
 
 const BASE_URL = "https://edtech-backend-mu.vercel.app/v1";
-// j
+
 
 // AUTH ENDPOINTS
 export const endpoints = {
